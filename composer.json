@@ -1,0 +1,20 @@
+{
+    "name": "danilo/readjsonendpoint",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/App/",
+            "Framework\\": "src/Framework/"
+
+        }
+    },
+    "authors": [
+        {
+            "name": "Danilo Zdravkovic",
+            "email": "danilo@myoffice.rs"
+        }
+    ],
+    "require": {
+        "mailchimp/marketing": "^3.0",
+        "phpmailer/phpmailer": "^6.9"
+    }
+}
